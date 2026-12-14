@@ -1,0 +1,552 @@
+{
+  "id": "b3c15cc5-a287-4abc-94b2-7c2177cf19e6",
+  "revision": 0,
+  "last_node_id": 4,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "AICG3D_MusicDesigner",
+      "pos": [
+        -1260,
+        60
+      ],
+      "size": [
+        376,
+        664
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "配方预设",
+          "type": "COMBO",
+          "widget": {
+            "name": "配方预设"
+          },
+          "link": null
+        },
+        {
+          "name": "曲风",
+          "type": "COMBO",
+          "widget": {
+            "name": "曲风"
+          },
+          "link": null
+        },
+        {
+          "name": "细分风格",
+          "type": "COMBO",
+          "widget": {
+            "name": "细分风格"
+          },
+          "link": null
+        },
+        {
+          "name": "融合风格",
+          "type": "COMBO",
+          "widget": {
+            "name": "融合风格"
+          },
+          "link": null
+        },
+        {
+          "name": "人声",
+          "type": "COMBO",
+          "widget": {
+            "name": "人声"
+          },
+          "link": null
+        },
+        {
+          "name": "人声音色",
+          "type": "COMBO",
+          "widget": {
+            "name": "人声音色"
+          },
+          "link": null
+        },
+        {
+          "name": "主奏乐器",
+          "type": "COMBO",
+          "widget": {
+            "name": "主奏乐器"
+          },
+          "link": null
+        },
+        {
+          "name": "辅助乐器一",
+          "type": "COMBO",
+          "widget": {
+            "name": "辅助乐器一"
+          },
+          "link": null
+        },
+        {
+          "name": "辅助乐器二",
+          "type": "COMBO",
+          "widget": {
+            "name": "辅助乐器二"
+          },
+          "link": null
+        },
+        {
+          "name": "节奏组",
+          "type": "COMBO",
+          "widget": {
+            "name": "节奏组"
+          },
+          "link": null
+        },
+        {
+          "name": "情绪",
+          "type": "COMBO",
+          "widget": {
+            "name": "情绪"
+          },
+          "link": null
+        },
+        {
+          "name": "律动",
+          "type": "COMBO",
+          "widget": {
+            "name": "律动"
+          },
+          "link": null
+        },
+        {
+          "name": "制作质感",
+          "type": "COMBO",
+          "widget": {
+            "name": "制作质感"
+          },
+          "link": null
+        },
+        {
+          "name": "年代",
+          "type": "COMBO",
+          "widget": {
+            "name": "年代"
+          },
+          "link": null
+        },
+        {
+          "name": "空间感",
+          "type": "COMBO",
+          "widget": {
+            "name": "空间感"
+          },
+          "link": null
+        },
+        {
+          "name": "BPM",
+          "type": "INT",
+          "widget": {
+            "name": "BPM"
+          },
+          "link": null
+        },
+        {
+          "name": "BPM跟随曲风",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "BPM跟随曲风"
+          },
+          "link": null
+        },
+        {
+          "name": "调性",
+          "type": "COMBO",
+          "widget": {
+            "name": "调性"
+          },
+          "link": null
+        },
+        {
+          "name": "拍号",
+          "type": "COMBO",
+          "widget": {
+            "name": "拍号"
+          },
+          "link": null
+        },
+        {
+          "name": "语言",
+          "type": "COMBO",
+          "widget": {
+            "name": "语言"
+          },
+          "link": null
+        },
+        {
+          "name": "时长(秒)",
+          "type": "FLOAT",
+          "widget": {
+            "name": "时长(秒)"
+          },
+          "link": null
+        },
+        {
+          "name": "批量",
+          "type": "INT",
+          "widget": {
+            "name": "批量"
+          },
+          "link": null
+        },
+        {
+          "name": "随机搭配",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "随机搭配"
+          },
+          "link": null
+        },
+        {
+          "name": "种子",
+          "type": "INT",
+          "widget": {
+            "name": "种子"
+          },
+          "link": null
+        },
+        {
+          "name": "描述形式",
+          "type": "COMBO",
+          "widget": {
+            "name": "描述形式"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "音乐设计包",
+          "type": "AICG3D_MUSIC",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "① 音乐设计台 · 曲风 / 人声 / 配器 / 速度",
+      "properties": {
+        "Node name for S&R": "AICG3D_MusicDesigner"
+      },
+      "widgets_values": [
+        "自定义",
+        "流行 Pop",
+        "抒情慢歌 Ballad",
+        "无（不融合）",
+        "女声 female vocal",
+        "清澈 clear",
+        "钢琴 piano",
+        "扫弦木吉他 strummed guitar",
+        "弦乐铺底 string pad",
+        "原声鼓组",
+        "温暖 warm",
+        "半速 half-time",
+        "精致 polished",
+        "2020 年代",
+        "录音棚 studio",
+        72,
+        false,
+        "C 大调",
+        "4/4",
+        "中文（zh）",
+        120.0,
+        1,
+        false,
+        123456,
+        "fixed",
+        "描述式（自然语言）"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "AICG3D_MusicPrompt",
+      "pos": [
+        -820,
+        60
+      ],
+      "size": [
+        384,
+        706
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "歌词",
+          "type": "STRING",
+          "widget": {
+            "name": "歌词"
+          },
+          "link": null
+        },
+        {
+          "name": "结构模板",
+          "type": "COMBO",
+          "widget": {
+            "name": "结构模板"
+          },
+          "link": null
+        },
+        {
+          "name": "纯音乐",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "纯音乐"
+          },
+          "link": null
+        },
+        {
+          "name": "补充描述",
+          "type": "STRING",
+          "widget": {
+            "name": "补充描述"
+          },
+          "link": null
+        },
+        {
+          "name": "排除描述",
+          "type": "STRING",
+          "widget": {
+            "name": "排除描述"
+          },
+          "link": null
+        },
+        {
+          "name": "音乐设计",
+          "type": "AICG3D_MUSIC",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "歌曲包",
+          "type": "AICG3D_MUSIC",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "② 歌词与提示台 · 歌词 / 段落 / 补充 / 排除",
+      "properties": {
+        "Node name for S&R": "AICG3D_MusicPrompt"
+      },
+      "widgets_values": [
+        "[Verse 1]\n电梯停在十七楼\n走廊尽头那盏灯还亮着\n我摸出钥匙\n听见锅里轻轻地响\n门缝里飘出葱花味\n你说汤在灶上温着\n我把一整天的疲惫\n挂上玄关的衣钩\n\n[Chorus]\n这一碗汤 盛着人间的火\n把远方 熬成家门口\n再晚的路 也有一盏灯\n替我留着 等我说 我回来了\n\n[Verse 2]\n你问我今天累不累\n我说还行 就是有点晚\n你没再问 把碗推过来\n说凉了 就再热一遍\n窗外有人骑车经过\n楼道感应灯亮了又暗\n我低头喝完最后一口\n忽然觉得 日子也没那么难\n\n[Chorus]\n这一碗汤 盛着人间的火\n把远方 熬成家门口\n再晚的路 也有一盏灯\n替我留着 等我说 我回来了\n\n[Bridge]\n等我也长成你的模样\n才知道 灯为什么整夜亮着\n才知道 有的爱 不说\n只把火 留在灶上\n\n[Outro]\n电梯停在十七楼\n走廊尽头 那盏灯 还亮着\n",
+        "自由填写",
+        false,
+        "抒情慢歌，钢琴主导，扫弦木吉他铺底，弦乐在第二段副歌轻轻推上来，半速鼓点，副歌音区上推、旋律易记，结尾钢琴单音收干净；温暖、真挚、不煽情。warm intimate ballad, female vocal, piano and acoustic guitar, soft strings, gentle half-time drums, memorable soaring chorus, clean piano ending, 72 bpm, C major, 4/4",
+        "说唱，电音，失真吉他，密集鼓点，男声，噪音，破音，突然静音"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "AICG3D_MusicStudio",
+      "pos": [
+        -370,
+        60
+      ],
+      "size": [
+        352,
+        436
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "音乐设计",
+          "type": "AICG3D_MUSIC",
+          "link": 2
+        },
+        {
+          "name": "模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "模型"
+          },
+          "link": null
+        },
+        {
+          "name": "步数",
+          "type": "INT",
+          "widget": {
+            "name": "步数"
+          },
+          "link": null
+        },
+        {
+          "name": "CFG",
+          "type": "FLOAT",
+          "widget": {
+            "name": "CFG"
+          },
+          "link": null
+        },
+        {
+          "name": "采样器",
+          "type": "COMBO",
+          "widget": {
+            "name": "采样器"
+          },
+          "link": null
+        },
+        {
+          "name": "调度器",
+          "type": "COMBO",
+          "widget": {
+            "name": "调度器"
+          },
+          "link": null
+        },
+        {
+          "name": "降噪",
+          "type": "FLOAT",
+          "widget": {
+            "name": "降噪"
+          },
+          "link": null
+        },
+        {
+          "name": "种子",
+          "type": "INT",
+          "widget": {
+            "name": "种子"
+          },
+          "link": null
+        },
+        {
+          "name": "ABC编曲草稿",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "ABC编曲草稿"
+          },
+          "link": null
+        },
+        {
+          "name": "语义码生成",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "语义码生成"
+          },
+          "link": null
+        },
+        {
+          "name": "语义码创造力",
+          "type": "FLOAT",
+          "widget": {
+            "name": "语义码创造力"
+          },
+          "link": null
+        },
+        {
+          "name": "分块解码",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "分块解码"
+          },
+          "link": null
+        },
+        {
+          "name": "模型架构",
+          "type": "COMBO",
+          "widget": {
+            "name": "模型架构"
+          },
+          "link": null
+        },
+        {
+          "name": "强制重载模型",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "强制重载模型"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "音频",
+          "type": "AUDIO",
+          "links": [],
+          "slot_index": 0
+        },
+        {
+          "name": "文件清单",
+          "type": "STRING",
+          "links": [],
+          "slot_index": 1
+        }
+      ],
+      "title": "③ 音乐引擎·母带 · 模型/采样/导出",
+      "properties": {
+        "Node name for S&R": "AICG3D_MusicEngine"
+      },
+      "widgets_values": [
+        "ace_music_v1_flash_int8_convrot.safetensors",
+        15,
+        1.0,
+        "euler",
+        "simple",
+        1.0,
+        888888,
+        "fixed",
+        false,
+        true,
+        0.85,
+        false,
+        "自动识别",
+        false,
+        "AICG3D音乐/等你回家",
+        "mp3",
+        "320k",
+        true,
+        -1.0,
+        true,
+        0.0,
+        1.2,
+        true,
+        1.05,
+        true
+      ],
+      "locallize_outputs": []
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      5,
+      "AICG3D_MUSIC"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "AICG3D_MUSIC"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.92,
+      "offset": [
+        1390,
+        250
+      ]
+    }
+  },
+  "version": 0.4
+}

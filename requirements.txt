@@ -1,0 +1,6 @@
+# comfyui-AICG3D-Music 依赖说明
+#
+# 不需要额外安装：音频编码使用 ComfyUI 自带的 soundfile 与 av。
+# 若某些精简环境缺失，可手动补装：
+# soundfile>=0.12
+# av>=12
